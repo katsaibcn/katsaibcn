@@ -2,8 +2,6 @@
 
 I’m a **Data & Reporting Specialist** based near Barcelona. My ever-curious mind has always loved taking messy things apart to see how they work—a habit that led me from 15+ years of wrestling complex operational and HR data into clean Excel workflows to discovering and specialising in **SQL, Python, DuckDB, BigQuery, and Power BI**.
 
-Whether it’s a sprawling music library, a reading log, or an enterprise dataset, I love finding the story hidden inside the numbers, building repeatable pipelines, and creating clear visualisations that help people actually *use* their data.
-
 ---
 
 ### My repos
